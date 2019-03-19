@@ -1,0 +1,1 @@
+![Database diagram](https://github.com/gijsvanlokven/hackathon2019/blob/master/database%20diagram.png?raw=true)
