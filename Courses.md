@@ -11,7 +11,8 @@ Get all assignments available. You can use the query parameter `lang` to filter 
 	"Name": "Node.js REST API", //the name of the course
 	"Description": "Learn the basics about Node.js and express.js", //the description about the course.
 	"Language": "JS", //the short name of the language like 'js' or 'csharp'
-	"Rating": 1559 //the rating of the course
+	"Rating": 1559, //the rating of the course
+        "Difficulty": 0, //a number between 0 and 4
 }
 ...
 ]
@@ -26,7 +27,8 @@ Get a single course.
 	"Name": "Node.js REST API", //the name of the course like 'REST api in express.js'
 	"Description": "Learn the basics about Node.js and express.js", //the description about the course.
 	"Language": "JS", //the short name of the language like 'js' or 'csharp'
-	"Rating": 1559, //the rating of the course.
+	"Rating": 1559, //the rating of the course
+        "Difficulty": 0, //a number between 0 and 4
 
 	"FirstQuestion": 1 //id of the first question to load.
 }
@@ -40,7 +42,7 @@ Create a new course.
 ```js
 {
 	"Name": "Node.JS", // the name of the course.
-	"Discription": "Learn the basics about node.js",
+	"Description": "Learn the basics about node.js",
 	"Language":"JS"
 }
 ```
@@ -53,8 +55,9 @@ Edit a course.
 ```js
 {
 	"Name": "Node.JS",
-	"Discription": "Learn the basics about node.js",
-	"Language":"JS"
+	"Description": "Learn the basics about node.js",
+	"Language":"JS",
+        "Difficulty": 1
 }
 ```
 
@@ -70,7 +73,8 @@ Get all recommended courses.
 	"Name": "Node.js REST API", //the name of the course
 	"Description": "Learn the basics about Node.js and express.js", //the description about the course.
 	"Language": "JS", //the short name of the language like 'js' or 'csharp'
-	"Rating": 1559 //the rating of the course
+	"Rating": 1559, //the rating of the course
+        "Difficulty": 3, //a number between 0 and 4
 }
 ...
 ]
