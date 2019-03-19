@@ -2,7 +2,7 @@
 
 ![](https://www.sohamkamani.com/node-oauth-37076b4d79602c984e15c9a9eb60b7a9.svg)
 
-## /*<a href="https://github.com/login/oauth/authorize?client_id=myclientid123&redirect_uri=http://localhost:8080/oauth/redirect">*
+## GET: request naar de Oauth van github met client id: c77599549e242cb29964
 
 Redirects client to Github Oauth page when authenticated sends request token to 'redirect_url' for further processing
 
