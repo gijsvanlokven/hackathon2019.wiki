@@ -5,7 +5,7 @@
 Get all assignments available. You can use the query parameter `lang` to filter on languages.
 
 ### Sample response
-```json
+```js
 [{
 	"CourseID": 0,
 	"Name": "Node.js REST API", //the name of the course
@@ -20,7 +20,7 @@ Get all assignments available. You can use the query parameter `lang` to filter 
 Get a single course.
 
 ### Sample response
-```json
+```js
 {
 	"CourseID": 0,
 	"Name": "Node.js REST API", //the name of the course like 'REST api in express.js'
@@ -37,7 +37,7 @@ Get a single course.
 Create a new course.
 
 ### expected body
-```json
+```js
 {
 	"Name": "Node.JS", // the name of the course.
 	"Discription": "Learn the basics about node.js",
@@ -50,7 +50,7 @@ Create a new course.
 Edit a course.
 
 ### expected body
-```json
+```js
 {
 	"Name": "Node.JS",
 	"Discription": "Learn the basics about node.js",
@@ -64,7 +64,7 @@ Edit a course.
 Get all recommended courses.
 
 ### Sample response
-```json
+```js
 [{
 	"CourseID": 0,
 	"Name": "Node.js REST API", //the name of the course
