@@ -43,7 +43,8 @@ Create a new course.
 {
 	"Name": "Node.JS", // the name of the course.
 	"Description": "Learn the basics about node.js",
-	"Language":"JS"
+	"Language":"JS",
+        "Difficulty":1
 }
 ```
 
