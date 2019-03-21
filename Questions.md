@@ -41,7 +41,12 @@ Get the question by id, you should recieve the question id from a course object.
 	"Type": "Code",
 	"Template": "let a = 4;\nlet b = 5;\n//add a and b and log the result to the console:\nconsole.log();",
 
-	"CorrectOutput": 9,
+	"CorrectOutput": [
+           {
+              "type": "log",
+              "line": "5"
+}
+],
 
 	"NextQuestion": 5
 }
