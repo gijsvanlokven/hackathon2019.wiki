@@ -17,7 +17,6 @@ Create a new Activity.
 ### expected body
 ```js
 {
-	"UserID": 0,
         "Type": "",
 	"Description": ""
 }
