@@ -9,6 +9,6 @@ Get all UserCourse records from current user.
 }
 ```
 
-## **[POST]** /{CourseID)
+## **[POST]** /{CourseID}
 
 Create a new record for a completed course.
