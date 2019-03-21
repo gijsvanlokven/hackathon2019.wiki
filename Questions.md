@@ -80,3 +80,55 @@ Get the question by id, you should recieve the question id from a course object.
 }
 ```
 If an answer with `EndCourse` is selected and its value is true the course is done.
+
+## **[GET]** /?course=
+Request all questions of a course. not very handy because of the treebased structure but it exist for future plans.
+
+### Sample response
+```js
+[
+	{
+	    "Question": "What means `const` in javascript?",
+
+	    "Type": "Question",
+        ...
+	}
+]
+```
+## **[POST]** /{course id}
+Put a question in the specific course id.
+
+### Sample request
+```js
+[
+    {
+	    "Question": "What means `const` in javascript?",
+
+	    "Type": "Question",
+        ...
+    }
+]
+```
+or if you want to upload one question:
+
+```js
+{
+	    "Question": "What means `const` in javascript?",
+
+	    "Type": "Question",
+        ...
+}
+```
+
+## **[PUT]** /{id}
+Edit a question.
+
+### Sample request
+```js
+{
+	    "Question": "What means `const` in javascript?",
+
+	    "Type": "Question",
+        ...
+}
+```
